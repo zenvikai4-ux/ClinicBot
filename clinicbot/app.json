@@ -1,0 +1,58 @@
+{
+  "expo": {
+    "name": "ClinicBot",
+    "slug": "clinicbot",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/images/icon.png",
+    "scheme": "clinicbot",
+    "userInterfaceStyle": "dark",
+    "splash": {
+      "image": "./assets/images/splash-icon.png",
+      "resizeMode": "contain",
+      "backgroundColor": "#0D0F14"
+    },
+    "android": {
+      "backgroundColor": "#0D0F14",
+      "package": "com.clinicbot.mobile",
+      "versionCode": 1,
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/images/icon.png",
+        "backgroundColor": "#0D0F14"
+      }
+    },
+    "ios": {
+      "supportsTablet": false,
+      "bundleIdentifier": "com.clinicbot.mobile"
+    },
+    "plugins": [
+      "expo-router",
+      "expo-font",
+      [
+        "expo-image-picker",
+        {
+          "photosPermission": "ClinicBot uses your photo library to upload before/after treatment photos."
+        }
+      ],
+      [
+        "expo-notifications",
+        {
+          "icon": "./assets/images/icon.png",
+          "color": "#2ECC71",
+          "sounds": []
+        }
+      ]
+    ],
+    "extra": {
+      "supabaseUrl": "",
+      "supabaseKey": "",
+      "clinicBotServerUrl": "",
+      "zenvikaiBackendUrl": "",
+      "router": {},
+      "eas": {
+        "projectId": ""
+      }
+    },
+    "owner": "zenvikais-organization"
+  }
+}
